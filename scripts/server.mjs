@@ -1,0 +1,4 @@
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
+const R=path.resolve('bron'),T={'.js':'text/javascript','.mjs':'text/javascript','.html':'text/html','.json':'application/json','.css':'text/css','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
+http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);if(u==='/leeg.html'){r.setHeader('content-type','text/html');const h=fs.readFileSync(R+'/index.html','utf8');const m=h.match(/<script type="importmap">[\s\S]*?<\/script>/);return r.end('<!doctype html><html><head>'+(m?m[0]:'')+'</head><body></body></html>');}
+const p=path.join(R,path.normalize(u));if(!p.startsWith(R)||!fs.existsSync(p)||fs.statSync(p).isDirectory()){r.statusCode=404;return r.end();}r.setHeader('content-type',T[path.extname(p)]||'application/octet-stream');fs.createReadStream(p).pipe(r);}).listen(8391,'127.0.0.1',()=>console.log('op 8391'));
