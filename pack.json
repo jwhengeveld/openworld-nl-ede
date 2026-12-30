@@ -9,12 +9,12 @@
   "beschrijvingen": {
     "en": "Ede at full scale, from Kernhem to the ENKA site, with 144 modelled buildings and monuments from Ede in 3D by Roland Smeenk, two windmills, the station and the Eder Kuil."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.4.1",
   "engineMax": "2.6.3",
   "maker": {
-    "naam": "Jan Willem Hengeveld",
-    "github": "jwhengeveld"
+    "naam": "Roland Smeenk",
+    "github": "rolandsmeenk"
   },
   "repository": "https://github.com/jwhengeveld/openworld-nl-ede",
   "licentie": {
@@ -281,7 +281,7 @@
     { "pad": "scripts/wijken.json", "grootte": 3856, "hash": "550c6bd34fe383a5e9dc47444cb4bb93f089dec02bf80748ab7e06e4dad8078f" },
     { "pad": "scripts/winkels.txt", "grootte": 14284, "hash": "f4eb0b2e6613064ba9c42fca9a5b169f4ebcb7869b90f1058cc5a5aec17e839f" },
     { "pad": "stad.js", "grootte": 322, "hash": "ba810296d98470acfd547f68d16c73317aebfb93e13d782bd227f1abace2173f" },
-    { "pad": "stad.json", "grootte": 22007, "hash": "c68ceb04dd800d68bcfc193b1d857a8356a8e0b84cbf84fc2042e3dafa5d237e" },
+    { "pad": "stad.json", "grootte": 22007, "hash": "e618ed6efefc7a71b3e31b9d6fe70aa86a652a752e58c01e4beca86b2c7f061b" },
     { "pad": "stadtekst.js", "grootte": 2160, "hash": "c5e6bb3816d7ad4b7b688e319d74b9f2e7aa6bb020f40c89c36274c33e62ba95" },
     { "pad": "taal/en.js", "grootte": 12974, "hash": "86cd474cdc34f035b47d5c48caf0fd138e129e7d70d6e25232cf25a278f01975" },
     { "pad": "taal/index.js", "grootte": 257, "hash": "099399fff18e95f7eb1cf77b7a2e93720c09703252786883917023e5801e8e8d" },

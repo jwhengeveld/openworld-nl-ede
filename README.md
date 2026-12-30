@@ -4,7 +4,7 @@ Ede op ware grootte, van Kernhem tot het ENKA-terrein, met 144 nagebouwde gebouw
 
 [![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl-ede)
 
-Versie 1.0.0, 56 MB. Gebouwen van Roland Smeenk, omgebouwd door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 56 MB. Oorspronkelijke maker: [Roland Smeenk](https://github.com/rolandsmeenk). Dit is de stad voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Met dank aan Roland Smeenk
 
@@ -61,7 +61,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 Ede at full scale, from Kernhem to the ENKA site, with 144 modelled buildings and monuments from Ede in 3D by Roland Smeenk, two windmills, the station and the Eder Kuil.
 
-Version 1.0.0, 56 MB. Buildings by Roland Smeenk, converted by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 56 MB. Original maker: [Roland Smeenk](https://github.com/rolandsmeenk). This is the city for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Credits
 
