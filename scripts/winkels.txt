@@ -1,0 +1,371 @@
+# winkels en horeca, uit OpenStreetMap (ODbL), nog na te lopen: merk (of - ) | naam | soort | straat nummer | breedte van de pui
+-|Catcher Restobar|eten|achterdoelen 11|7
+-|7 Continenten|eten|achterdoelen 25|7
+-|QEMMO style for men|kleding|achterdoelen 68|7
+-|Ose style wonen|bed|achterdoelen 86|8
+-|Beautysalon de nieuwe huid|schoonheid|achterdoelen 100|6
+-|Eetwinkel De Jongens|eten|achterdoelen 104|7
+-|BrainWash|kapper|achterdoelen 110|5.5
+-|Tonnie's Bikeshop|fietsen|amsterdamseweg 1|8
+-|Moka|kapper|amsterdamseweg 2|5.5
+-|Buitenzorg|eten|amsterdamseweg 19|7
+-|Lammert van de Bospoort|super|amsterdamseweg 20|7
+msmode|||arnhemseweg 1|7
+mcdonalds|||arnhemseweg 2|6
+-|Jac Hensen|kleding|arnhemseweg 4|7
+-|Bedding Slaapcomfort|bed|arnhemseweg 5|8
+-|Ballast Slapen|bed|arnhemseweg 6|8
+-|Fietsreparatie.nl|fietsen|bellestein 15|8
+-|2 Kappers|kapper|bellestein 17|5.5
+-|Optiek Sloof|optiek|bellestein 21|6
+zeeman|||bellestein 23|7
+-|Marhaba|super|bellestein 29|7
+-|Flamingo Bellestein|bloemen|bellestein 37|6
+-|DA|drogist|bellestein 41|8
+primera|||bellestein 45|6
+-|Equipe Hairstyling|kapper|bellestein 49|5.5
+-|Het Dierenparadijs|dieren|bellestein 51|7
+-|New Garden|eten|bellestein 53|7
+-|Mr. Sushi|eten|bellestein 57|7
+-|Safari Supermarket|super|bellestein 59|12
+jumbo|||bellestein 63|12
+-|Bakkerij Bellestein|bakker|bellestein 71|6
+kruidvat|||bellestein 73|8
+-|HB Goudsmeden Juweliers|juwelier|bellestein 83|5.5
+-|Velthuis Interieur|cadeau|bellestein 85|6.5
+-|Plein 89|snack|bellestein 89|6
+-|Hadi kleding op maat|naai|bellestein 93|5.5
+-|Star Kapsalon|kapper|bellestein 93|5.5
+-|Prandium|eten|bellestein 99|7
+-|Gouden Schaar|kapper|bellestein 101|5.5
+-|Restaurant Ruya|eten|bellestein 103|7
+lidl|||bellestein 109|12
+-|Atelier|eten|bennekomseweg 24|7
+-|Zenzata|kroeg|bennekomseweg 24|6.5
+-|Gentlemenbarbershop|kapper|blokkenweg 1|5.5
+-|Just for Feet|schoenen|boogstraat 3|7
+-|Telefoon Star|telefoon|boogstraat 4|5
+-|'t Frietje|snack|boogstraat 7|6
+-|Koel optics|optiek|boogstraat 10|6
+-|De Bospoort|koffie|bospoort 1|6.5
+-|Carteam Autoservice de|garage|bospoort 23|9
+-|Moeke|eten|breelaan 2|7
+-|Cafe chillerz|koffie|brouwerstraat 3|6.5
+-|Ruig|koffie|brouwerstraat 13|6.5
+-|Cafetaria Buuz|snack|brouwerstraat 15|6
+-|Nettorama|super|brouwerstraat 21|12
+mediamarkt|||brouwerstraat 21|9
+-|KiK|kleding|brouwerstraat 25|7
+action|||brouwerstraat 26|11
+-|Slagerij - Poelier|slager|brouwerstraat 61|6
+-|Japans Restaurant Edo|eten|brouwerstraat 63|7
+-|Echte Bakker van der Veer|bakker|brouwerstraat 116|6
+-|Runnersworld|sport|brouwerstraat 118|8
+-|Martin ter Stege Uw Slager|slager|brouwerstraat 120|6
+ah|||bunschoterplein 1|12
+-|Hoogvliet|super|de halte 269|12
+-|Marianne's Bruidsmode|kleding|de wiek 5|7
+-|Prijsmepper|discount|de wiek 11|11
+-|Goodlooking Kapsalon|kapper|de wiek 17|5.5
+-|Damesmode de Lantaarn|kleding|doelenstraat 16|7
+-|Kledingreparatie Doelen|naai|doelenstraat 30|5.5
+-|Hippe Tante|schoenen|doelenstraat 58|7
+ok|||dr. w. dreeslaan 25|7
+peugeot|||einsteinstraat 20|12
+-|EK Tweewielers|fietsen|enkalaan 18|8
+-|Veda Bikes|fietsen|frankeneng 5|8
+-|Lobbes.nl|speelgoed|galvanistraat 8|7
+-|Lucardi|juwelier|grotestraat 1|5.5
+-|Het Vishuis|snack|grotestraat 2|5.5
+hollandbarrett|||grotestraat 3|6
+-|De notenwinkel van Ede|kaas|grotestraat 4|5.5
+jonesjones|||grotestraat 6|7
+boekenvoordeel|||grotestraat 7|7
+-|VI Computer|elektro|grotestraat 9|6
+newyorker|||grotestraat 11|7
+-|By Bakker|kleding|grotestraat 12|7
+-|Schuurman Schoenen|schoenen|grotestraat 15|7
+vanharen|||grotestraat 16|7
+jeanscentre|||grotestraat 17|7
+tui|||grotestraat 19|6
+hunkemoller|||grotestraat 20|7
+-|WE|kleding|grotestraat 21|7
+jeanscentre|||grotestraat 23|7
+-|Boek en Buro|boeken|grotestraat 26|7
+-|Snoopies|snoep|grotestraat 27|5.5
+hm|||grotestraat 31|7
+-|Cecil Street One|kleding|grotestraat 32|7
+only|||grotestraat 34|7
+intertoys|||grotestraat 35|7
+-|Soxx skinwear|kleding|grotestraat 39|7
+-|Pearle|optiek|grotestraat 41|6
+shoeby|||grotestraat 42|7
+open32|||grotestraat 45|7
+-|De Gulle Gaper|eten|grotestraat 46|7
+hema|||grotestraat 48|12
+sting|||grotestraat 50|7
+iciparis|||grotestraat 52|6
+ziengs|||grotestraat 53|7
+grandoptical|||grotestraat 54|6
+-|Amac|elektro|grotestraat 56|6
+-|Zuivelhoeve|kaas|grotestraat 57|5.5
+-|Bij de Toren|eten|grotestraat 60|7
+-|Optiek sloof|optiek|grotestraat 62|6
+kruidvat|||grotestraat 63|8
+-|Ter Horst van Geel|kleding|grotestraat 65|7
+-|H!PP|kleding|grotestraat 66|7
+-|Ulla Popken|kleding|grotestraat 66|7
+-|Jack & Jones|kleding|grotestraat 67|7
+specsavers|||grotestraat 67|6
+etos|||grotestraat 69|8
+norah|||grotestraat 71|7
+-|Hästens|bed|grotestraat 72|8
+-|Veluwsch Slapen by|bed|grotestraat 72|8
+bakkerbart|||grotestraat 73|6
+-|Pure|kroeg|grotestraat 74|6.5
+bonita|||grotestraat 75|7
+-|eyes + more|optiek|grotestraat 77|6
+-|De Garage|kleding|grotestraat 81|7
+-|De Kaasstolp|kaas|grotestraat 85|5.5
+-|The Barberstation|kapper|grotestraat 89|5.5
+-|ALFA Barbershop|kapper|grotestraat 93|5.5
+zeeman|||grotestraat 97|7
+-|Café 100|koffie|grotestraat 100|6.5
+-|Cosmo Hairstyling|kapper|grotestraat 101|5.5
+-|Melk & Puur|snoep|grotestraat 103|5.5
+-|Barbershop Papillon|kapper|grotestraat 106|5.5
+-|Balkan|eten|grotestraat 114|7
+-|di Mario|snack|grotestraat 116|6
+-|Family Vibe Social House|eten|grotestraat 133|7
+-|Bloembinderij Roel|bloemen|grotestraat 155|6
+-|China Town|eten|hakselseweg 15|7
+-|Restore|kringloop|hoefweg 2|9
+-|Aanhuis.nl|cadeau|hoefweg 8|6.5
+kippie|||hof van gelderland 1|6
+primera|||hoog maanen 1|6
+lidl|||hoog maanen 42|12
+jumbo|||hoog maanen 45|12
+kruidvat|||hoog maanen 48|8
+-|flamingo|bloemen|hoog maanen 50|6
+-|Eetcafe Ilayda|eten|hoog maanen 51|7
+-|Boekhorst autoschade|garage|hoorn 8|9
+-|Auto Velocità|garage|hoorn 17|9
+-|Autobedrijf De Hoorn Ede|garage|hoorn 23|9
+-|Biologisch boerderijwinkel|super|kalverkampweg 1|7
+-|Visgilde Rijsemus|snack|kamperfoelielaan 55|5.5
+-|AMI Kappers|kapper|keesomstraat 3|5.5
+ah|||keesomstraat 3|12
+cena|||keesomstraat 3|7
+etos|||keesomstraat 3|8
+gallgall|||keesomstraat 3|6
+-|Bloemenhandel van den Born|bloemen|kerkweg 31|6
+-|Cafetaria Spoorzicht|snack|kerkweg 33|6
+-|Pannenkoekenboerderij|eten|kernhemseweg 3|7
+-|Kwik Fit|garage|klaphekweg 18|9
+-|ABC Banden & Autoservice|garage|klaphekweg 28|9
+-|Het Pomphuis|eten|klinkenbergerweg 41|7
+-|Autohuis Ede|garage|klinkenbergerweg 116|9
+-|Protruck|auto|knuttelweg 8|12
+-|Toko Fennis|super|kolkakkerweg 85|7
+wibra|||kuiperplein 5|7
+-|Estilista Hairmotion|kapper|kuiperplein 35|5.5
+-|Holyland|eten|kuiperplein 39|7
+-|Syria supermarket|super|kuiperplein 39|7
+-|Rien Meijer|auto|leendert tulplaan 6|12
+-|Karwei|bouw|lorentzstraat 1|14
+-|Lunchroom Lorentzo|eten|lorentzstraat 1|7
+-|ZOO&ZO dierenspeciaalzaak|dieren|lorentzstraat 1|7
+praxis|||lorentzstraat 1|14
+-|Toolstation|bouw|lorentzstraat 2|14
+-|Warmteservice|bouw|lorentzstraat 2|9
+-|Wasco|bouw|lorentzstraat 2|9
+-|Welkoop|bloemen|lorentzstraat 2|14
+-|Gamma|bouw|lorentzstraat 3|14
+-|Dozon|bouw|lorentzstraat 5|9
+tinq|||lorentzstraat 5|7
+-|I-Mobile Ede|telefoon|maandereind 1|5
+-|Takko Fashion|kleding|maandereind 2|7
+-|Roy's bloemen|bloemen|maandereind 3|6
+-|Twinkle Juweliers|juwelier|maandereind 5|5.5
+-|Barberhouse|kapper|maandereind 9|5.5
+-|Boekhandel F. Hardeman|boeken|maandereind 10|7
+-|Bella Milano|eten|maandereind 12|7
+-|Mixor|snack|maandereind 14|6
+-|Lekker by Inge|koffie|maandereind 15|6.5
+hansanders|||maandereind 16|6
+-|Blokkie's Mode|kleding|maandereind 18|7
+-|2nd Chance Shoes & Fashion|kleding|maandereind 19|7
+wibra|||maandereind 20|7
+-|Edelsmid Atelier|juwelier|maandereind 21|5.5
+-|De Mangoboom|eten|maandereind 23|7
+-|Sari Marijs|kleding|maandereind 25|7
+-|Bedtextiel Outlet|bed|maandereind 26|8
+-|Bijmij|kleding|maandereind 41|7
+-|Toes herenmode|kleding|maandereind 41|7
+-|Sfeer en Meer|kleding|maandereind 42|7
+-|Just For Feet|schoenen|maandereind 44|7
+-|Kris en Daan|juwelier|maandereind 48|5.5
+-|Kapsalon Re-Style|kapper|maandereind 50|5.5
+-|Edese Schaar|naai|maandereind 56|5.5
+-|Café MAEV|koffie|maandereind 64|6.5
+-|TapAsia|eten|maandereind 79|7
+-|Goudpoort Juwelier|juwelier|maanderpoort 5|5.5
+-|Pizza en Pizza|eten|maanderpoort 17|7
+-|PURO GELATO & CAFFE|ijs|maanderpoort 23|5.5
+-|Barnies Luxe|snack|maanderpoort 25|6
+-|Auping|bed|maanderweg 2|8
+-|Onderdelenhuis Ede|bouw|maanderweg 40|14
+-|Odin|super|maanderweg 42|7
+-|Foodvibes|snack|maanderweg 46|6
+-|Kaas van Kees|kaas|maanderweg 76|5.5
+-|Lenteweelde Plate|bloemen|markt 2|6
+-|Go Asian|eten|markt 4|7
+-|Döner plana|snack|markt 8|6
+-|Mr. Bojangels|kroeg|marktstraat 69|7
+-|Koka House|eten|molenstraat 100|7
+-|Sole d'Italia|eten|molenstraat 110|7
+-|Restaurant de baron van|eten|molenstraat 112|7
+-|Multifriet|snack|molenstraat 116|6
+-|Bernardo|ijs|molenstraat 118|5.5
+-|Mantel Servicepunt|fietsen|molenstraat 128|8
+-|Mantel|fietsen|molenstraat 128|8
+-|Otoro Sushi|eten|molenstraat 136|7
+-|Bas coiffures|kapper|molenstraat 138|5.5
+-|De heus optiek|optiek|molenstraat 140|6
+-|De Molen|snack|molenstraat 145|6
+-|Bruidshuis 't Koetsje|kleding|molenstraat 204|7
+-|Café de Pineut|koffie|museumplein 1|6.5
+-|Red's Tapas Grill & Bar|eten|museumplein 2|7
+-|Villa Brutus|eten|museumplein 3|7
+-|Barn's Barber|kapper|nassaulaan 2|5.5
+-|Joshua de Herenkapper|kapper|nieuwe kazernelaan 2|5.5
+-|La Vigna|kroeg|nieuwe stationsstraat 2|6.5
+-|Eetkamer Lamens|eten|nieuwe stationsstraat 4|7
+-|Brownies&downieS|eten|nieuwe stationsstraat 5|7
+-|De Burgermeester|snack|nieuwe stationsstraat 7|6
+-|Edes Proeflokaal|eten|nieuwe stationsstraat 8|7
+-|Steaks&Zo|eten|nieuwe stationsstraat 9|7
+-|Cafe Harvest|koffie|nieuwe stationsstraat 12|6.5
+-|'t Zusje|eten|nieuwe stationsstraat 13|7
+cubanita|||nieuwe stationsstraat 17|7
+-|Grand Café Premier|kroeg|nieuwe stationsstraat 19|6.5
+-|Armonia|eten|nieuwe stationsstraat 20|7
+-|Rosto Grillroom|eten|nieuwe stationsstraat 23|7
+-|Café Substitute|kroeg|nieuwe stationsstraat 27|7
+-|Kreta|eten|nieuwe stationsstraat 30|7
+-|Café de Compaen|kroeg|nieuwe stationsstraat 31|7
+-|OFM.|kleding|nieuwe stationsstraat 36|7
+-|Die Grenze|discount|nieuwe stationsstraat 40|11
+-|Texas Ribs 'n Chicken Ede|snack|nieuwe stationsstraat 41|6
+-|Jansen autogroep|auto|noorder parallelweg 15|12
+-|Flannagan's|kroeg|notaris fischerstraat 4|7
+-|Auke|fietsen|notaris fischerstraat 7|8
+-|Meet-Inn|eten|notaris fischerstraat 10|7
+-|Bellise Mode|kleding|oude kerkplein 5|7
+-|Stadscafe Oscar|eten|oude kerkplein 20|7
+scapino|||oude kerkplein 26|7
+-|30ML|koffie|oude kerkplein 68|6.5
+-|De Quack|eten|parkweg 16|7
+-|De Vijf|koffie|parkweg 23|6.5
+-|Eetcafe Volkan|eten|parkweg 24|7
+-|De Kroeg|kroeg|parkweg 29|7
+-|The Jug|kroeg|parkweg 31|7
+-|Piramide|eten|parkweg 37|7
+-|De Slok|kroeg|parkweg 41|7
+-|Istanbul|eten|parkweg 43|7
+-|Classic Chicken|snack|parkweg 76|6
+-|Schoonheidssalon Sen|schoonheid|parkweg 78|6
+-|De Foundation Skincare|schoonheid|parkweg 79|6
+-|People Behind The Mirror|kapper|parkweg 81|5.5
+-|'t Egeltje|kleding|parkweg 83|7
+-|Foodhouse Ede|snack|parkweg 85|6
+-|Vakgarage Zuid|garage|parkweg 90|9
+-|Electro World Verkerk|elektro|parkweg 93|9
+-|Louis van Gelder Opticiën|optiek|parkweg 95|6
+-|Spare Rib Express|snack|parkweg 101|6
+-|Lale Market|super|parkweg 131|12
+-|Unique Barber|kapper|parkweg 135|5.5
+-|Sham BBQ|eten|parkweg 137|7
+-|Kapsalon Ede|kapper|parkweg 143|5.5
+-|Lunchroom Smiles|eten|parkweg 143|7
+kruidvat|||parkweide 6|8
+etos|||parkweide 8|8
+-|AMI Kappers|kapper|parkweide 10|5.5
+gallgall|||parkweide 12|6
+ah|||parkweide 14|12
+-|Avablooms|bloemen|parkweide 16|6
+-|De Koopman|super|parkweide 20|6.5
+-|Mr. Fillet|slager|parkweide 22|6
+-|Brood & Co|bakker|parkweide 24|6
+-|Bakhuus Parkweide|snack|parkweide 26|6
+aldi|||parkweide 28|12
+-|Döner Rails|eten|polar bearsplein 18|7
+subway|||polar bearsplein 20|6
+-|Stationshuiskamer|koffie|polar bearsplein 24|6.5
+-|Tony's Coffee & More|super|rijksweg 4|7
+-|Café 't Kleintje|kroeg|rozenplein 1|7
+-|Snackpoint 't Hoekje|snack|rozenplein 1|6
+ah|||rozenplein 8|12
+gallgall|||rozenplein 8|6
+-|Slagerij Pater|slager|rozenplein 17|6
+-|DA|drogist|rozenplein 21|8
+-|De Wilgenteen|bloemen|rozenplein 33|6
+keurslager|||rozenplein 45|6
+-|IJssalon Hans en Grietje|ijs|rozenplein 49|5.5
+dominos|||rozenplein 62|6
+-|De Vink|kroeg|schaapsweg 9|7
+-|De Salonkamer|kapper|schaapsweg 22|5.5
+-|Werkman Tweewielers|fietsen|schaapsweg 55|8
+-|Groencentrum Vd Lagemaat|bloemen|schaapsweg 80|6
+-|G.V.E.|auto|slijpkruikweg 23|12
+-|Fietsvoordeelshop.nl|fietsen|slijpkruikweg 30|8
+-|De Tamboer|snack|soembalaan 6|6
+-|SPAR express|super|soembaplein 20|7
+-|Kappa-Docië|snack|stationsplein 2|6
+-|Dixie's|eten|stationsweg 2|7
+-|Da Aldo|eten|stationsweg 6|7
+-|Bistro Twaalf 14|eten|stationsweg 12|7
+-|Oogzorg Centrum Ede|optiek|stationsweg 24|6
+-|Cafe Bar Station|koffie|stationsweg 124|6.5
+-|Trek|fietsen|telefoonweg 54|8
+-|Kringloop Vee|kringloop|telefoonweg 60|9
+-|Polski Sklep Ede|super|telefoonweg 64|7
+-|Asian Toko|super|telefoonweg 66|7
+-|Crazy Panda|eten|telefoonweg 70|7
+-|Kapsalon Le monde|kapper|telefoonweg 72|5.5
+-|Happy Thai Corner|eten|telefoonweg 75|7
+-|I Love Sushi Ede|eten|telefoonweg 79|7
+newyorkpizza|||telefoonweg 130|6
+-|Fietscity Ede|fietsen|telefoonweg 131|8
+-|Kwantum|bed|telefoonweg 194|8
+-|VD Wiel Optiek|optiek|telefoonweg 212|6
+-|Goudpoort Juwelier|juwelier|torenstraat 2|5.5
+-|Sportted|sport|torenstraat 2|8
+-|Be®Nice|kleding|torenstraat 10|7
+-|Bij Audrey|kleding|torenstraat 12|7
+-|Sushico|eten|torenstraat 16|7
+-|Apriori|kleding|torenstraat 39|7
+-|11teamsports|sport|torenstraat 41|8
+-|Kapsalon Irene|kapper|veenderweg 83|5.5
+-|Venezia|eten|veenderweg 91|7
+-|Cafetaria Veenderweg|snack|veenderweg 99|6
+-|Shi Woo|eten|veenderweg 115|7
+-|Boekhout computerservice|elektro|veldhuizerweg 27|6
+-|ZAZA Mode|kleding|vendelstraat 3|7
+-|Chocolata|koffie|vendelstraat 5|6.5
+-|Crêperie LaVendel|eten|vendelstraat 6|7
+-|Hizi hair|kapper|vendelstraat 7|5.5
+-|Koffie&Koffie|koffie|vendelstraat 9|6.5
+-|Geeksheaven|speelgoed|vendelstraat 12|7
+-|D-reizen|reis|vendelstraat 17|6
+-|Fusion Dome fun & food|eten|vening meineszstraat 4|7
+-|Jorisbrood|bakker|verbindelaarsweg 90|6
+-|Craving for Green|eten|verbindelaarsweg 138|7
+aldi|||verlengde blokkenweg 16|12
+-|De Lindenhorst|bloemen|verlengde maanderweg 56|6
+-|2WielerCentrum Ede|fietsen|verlengde maanderweg 106|8
+-|Goofy's Corner|snack|verlengde maanderweg 160|6
+-|Werbo|fietsen|waterloweg 63|8
+-|Resy's|eten|willem horstingstraat 58|7
+-|Kuykie's snackbar|snack|willem pijperlaan 12|6
+-|Eijlander|elektro|zanderijweg 12|9

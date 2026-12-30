@@ -43,3 +43,15 @@ Grond, water, alle andere huizen, hoogte, wegen, sporen, dienstregeling, borden 
 4. `omzetten.py` (met `doorgang.py`) schrijft `data/gebouwen.bin.gz`.
 
 De scripts zijn voor deze ene ombouw geschreven. Ze staan hier zodat te volgen is wat er gebeurd is.
+
+### Bestanden voor een nieuwe bouw
+
+| Bestand in `scripts/` | Waar het hoort of wat het doet |
+|---|---|
+| `engine-2.6.3.patch` | kleine aanpassingen aan de engine en de bouwscripts die deze bouw gebruikte: `git apply` op versie 2.6.3 |
+| `pijplijn.json` | `game/steden/ede/pijplijn.json` |
+| `winkels.txt` | `tools/winkels/ede.txt`, uit OpenStreetMap (ODbL) |
+| `bomen.json` | `tools/bomen/ede.json` |
+| `inhoud.py` | schrijft teksten, plekken en opdrachten in `stad.json` en `taal/`; leest `wijken.json` en `racenamen.json` ernaast |
+
+Wat nog nagevraagd moet worden staat in [open-vragen.json](open-vragen.json). Wie Ede goed kent is welkom om te helpen.

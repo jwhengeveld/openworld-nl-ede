@@ -1,0 +1,35 @@
+{
+  "fasen": {},
+  "vragen": [
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "Kloppen de teksten bij de plekken? Ze rusten op Wikipedia, het monumentenregister, de gemeente en Herbergier; niet alles heeft een tweede bron."
+    },
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "Waarvoor is de Stingerbol gebruikt en wat stelt On the Rocks voor? Daar vond ik geen stevige bron voor, dus de tekst laat het open."
+    },
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "Zitten Akoesticum en de Edesche Concertzaal nog op de plek die de tekst noemt?"
+    },
+    {
+      "fase": "winkels",
+      "datum": "2026-12-30",
+      "vraag": "Zijn de winkels nog actueel? De lijst komt uit OpenStreetMap en is niet ter plaatse gecontroleerd."
+    },
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "De nagebouwde gebouwen hebben geen muurschilderingen, logo's en opschriften. Is er toestemming om die erbij te doen?"
+    },
+    {
+      "fase": "openbaar",
+      "datum": "2026-12-30",
+      "vraag": "Moet Ede in aanbod.json, de lijst van goedgekeurde steden?"
+    }
+  ]
+}
